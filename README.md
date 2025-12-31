@@ -116,11 +116,11 @@ async function getData() {
 ## ✅ Project Status: TODOs
 
 ### Done
-- [v] **Core Architecture**: Class-based structure with `create` factory.
-- [v] **Interceptor System**: Full support for Request and Response interceptors (Success & Error paths).
-- [v] **Timeouts**: Implemented using `AbortController`.
-- [v] **HTTP Methods**: Support for GET, POST, PUT, DELETE, PATCH.
-- [v] **Native Fetch**: Successfully using native `fetch` (Node 18+ or Browser).
+- [x] **Core Architecture**: Class-based structure with `create` factory.
+- [x] **Interceptor System**: Full support for Request and Response interceptors (Success & Error paths).
+- [x] **Timeouts**: Implemented using `AbortController`.
+- [x] **HTTP Methods**: Support for GET, POST, PUT, DELETE, PATCH.
+- [x] **Native Fetch**: Successfully using native `fetch` (Node 18+ or Browser).
 
 ### Left to Add / Future Improvements
 - [ ] **Response Transform**: Currently returns the raw `Response` object. Could add `transformResponse` to auto-parse JSON (like Axios `data` property).
